@@ -1,0 +1,7 @@
+role_1	role_2	shared_GSM	overlapping_pairs
+paired	paired	0	none
+discovery	paired	0	none
+discovery	discovery	0	none
+discovery	holdout	0	none
+holdout	paired	0	none
+holdout	holdout	0	none

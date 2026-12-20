@@ -1,0 +1,219 @@
+{
+  "n_sections": 81,
+  "n_cohorts": 2,
+  "n_genes_tested": 3502,
+  "top_non_FISUS_genes": [
+    {
+      "gene": "ABHD6",
+      "meta_delta_log_cpm": 0.3016597848377986,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "ABHD2",
+      "meta_delta_log_cpm": 0.16483059067486824,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "DGAT1",
+      "meta_delta_log_cpm": 0.2493664326396117,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "HELLS",
+      "meta_delta_log_cpm": -0.11607085003253821,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "GTF2A2",
+      "meta_delta_log_cpm": 0.14073472720308303,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "GUCY1B1",
+      "meta_delta_log_cpm": -0.18543706445442298,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "HKDC1",
+      "meta_delta_log_cpm": 0.556744103444805,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "KIF1B",
+      "meta_delta_log_cpm": 0.08799598950090097,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "FOXC1",
+      "meta_delta_log_cpm": -0.05326255025810494,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "FOSL1",
+      "meta_delta_log_cpm": 0.40686135712048865,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "KPNA2",
+      "meta_delta_log_cpm": 0.009923865836643661,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "HEYL",
+      "meta_delta_log_cpm": -0.08502418084552897,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "HEXIM1",
+      "meta_delta_log_cpm": 0.13062331389470902,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "WDR90",
+      "meta_delta_log_cpm": -0.2688239733801278,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "WIPF1",
+      "meta_delta_log_cpm": -0.25915550197172244,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "ACOX2",
+      "meta_delta_log_cpm": 0.35405835464252344,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "XAF1",
+      "meta_delta_log_cpm": -0.07045272520381111,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "NOTCH3",
+      "meta_delta_log_cpm": -0.16087903796169653,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "USH1C",
+      "meta_delta_log_cpm": 0.32584461654558433,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    },
+    {
+      "gene": "UQCRH",
+      "meta_delta_log_cpm": 0.19199238650762948,
+      "normal_p": 0.0,
+      "FDR": 0.0
+    }
+  ],
+  "top_programs": [
+    {
+      "program": "Protein Secretion",
+      "meta_standardized_delta": 0.14610910395800197,
+      "normal_p": 2.6157502522730784e-11,
+      "FDR": 9.242317558031543e-10
+    },
+    {
+      "program": "Oxidative Phosphorylation",
+      "meta_standardized_delta": 0.15441980548025347,
+      "normal_p": 1.1598747807315979e-10,
+      "FDR": 2.4589345351509873e-09
+    },
+    {
+      "program": "Adipogenesis",
+      "meta_standardized_delta": 0.09687922829737693,
+      "normal_p": 2.7321578205844395e-10,
+      "FDR": 4.826812149699176e-09
+    },
+    {
+      "program": "Xenobiotic Metabolism",
+      "meta_standardized_delta": 0.10963974591058435,
+      "normal_p": 5.562572937115224e-09,
+      "FDR": 6.551474792602376e-08
+    },
+    {
+      "program": "Reactive Oxygen Species Pathway",
+      "meta_standardized_delta": 0.09085174430735399,
+      "normal_p": 1.4455633079703936e-07,
+      "FDR": 1.2769142553738477e-06
+    },
+    {
+      "program": "Fatty Acid Metabolism",
+      "meta_standardized_delta": 0.13689457141149036,
+      "normal_p": 4.1255341326289633e-07,
+      "FDR": 3.123618700419072e-06
+    },
+    {
+      "program": "Cholesterol Homeostasis",
+      "meta_standardized_delta": 0.12007912078768436,
+      "normal_p": 5.834482735992503e-07,
+      "FDR": 3.8653448125950334e-06
+    },
+    {
+      "program": "Estrogen Response Late",
+      "meta_standardized_delta": 0.08737226168121308,
+      "normal_p": 1.3872634931824654e-06,
+      "FDR": 7.739470014596913e-06
+    },
+    {
+      "program": "mTORC1 Signaling",
+      "meta_standardized_delta": 0.10716913887392128,
+      "normal_p": 2.409103560899127e-06,
+      "FDR": 1.2768248872765372e-05
+    },
+    {
+      "program": "Bile Acid Metabolism",
+      "meta_standardized_delta": 0.10488175015199364,
+      "normal_p": 3.1054415300043295e-05,
+      "FDR": 0.00014312034877411256
+    },
+    {
+      "program": "Estrogen Response Early",
+      "meta_standardized_delta": 0.0835850995238154,
+      "normal_p": 3.850366718574767e-05,
+      "FDR": 0.0001632555488675701
+    },
+    {
+      "program": "Pperoxisome",
+      "meta_standardized_delta": 0.09317204993627769,
+      "normal_p": 0.00018116404673522638,
+      "FDR": 0.0006214250783308759
+    },
+    {
+      "program": "Interferon Alpha Response",
+      "meta_standardized_delta": 0.10268609775709396,
+      "normal_p": 0.00018173752290808634,
+      "FDR": 0.0006214250783308759
+    },
+    {
+      "program": "p53 Pathway",
+      "meta_standardized_delta": 0.08097302814219261,
+      "normal_p": 0.00020656229441936015,
+      "FDR": 0.0006255886630986337
+    },
+    {
+      "program": "Myc Targets V1",
+      "meta_standardized_delta": 0.09052165906433023,
+      "normal_p": 0.0002786199416546545,
+      "FDR": 0.000777202995141931
+    }
+  ]
+}

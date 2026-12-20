@@ -1,0 +1,73 @@
+gsm	section_gsm	title	donor	stage	subtype	sampling_location
+GSM8349861	GSM8349861	Donor 01, 10x ST, Tumor, Stage I, Intestinal, In-between	D01	Stage I	Intestinal	In-between
+GSM8349862	GSM8349862	Donor 01, 10x ST, Tumor, Stage I, Intestinal, Edge	D01	Stage I	Intestinal	Edge
+GSM8349863	GSM8349863	Donor 02, 10x ST, Tumor, Stage III, Indeterminate, Core	D02	Stage III	Indeterminate	Core
+GSM8349864	GSM8349864	Donor 02, 10x ST, Tumor, Stage III, Indeterminate, In-between	D02	Stage III	Indeterminate	In-between
+GSM8349865	GSM8349865	Donor 03, 10x ST, Tumor, Stage III, Intestinal, In-between	D03	Stage III	Intestinal	In-between
+GSM8349866	GSM8349866	Donor 03, 10x ST, Tumor, Stage III, Intestinal, Edge	D03	Stage III	Intestinal	Edge
+GSM8349867	GSM8349867	Donor 07, 10x ST, Tumor, Stage III, Indeterminate, In-between	D07	Stage III	Indeterminate	In-between
+GSM8349868	GSM8349868	Donor 09, 10x ST, Tumor, Stage III, Indeterminate, In-between	D09	Stage III	Indeterminate	In-between
+GSM8349869	GSM8349869	Donor 09, 10x ST, Tumor, Stage III, Indeterminate, Edge	D09	Stage III	Indeterminate	Edge
+GSM8349870	GSM8349870	Donor 10, 10x ST, Tumor, Stage III, Intestinal, In-between	D10	Stage III	Intestinal	In-between
+GSM8349871	GSM8349871	Donor 11, 10x ST, Tumor, Stage III, Indeterminate, Core	D11	Stage III	Indeterminate	Core
+GSM8349872	GSM8349872	Donor 11, 10x ST, Tumor, Stage III, Indeterminate, In-between	D11	Stage III	Indeterminate	In-between
+GSM8349873	GSM8349873	Donor 12, 10x ST, Tumor, Stage II, Diffuse, Core	D12	Stage II	Diffuse	Core
+GSM8349874	GSM8349874	Donor 12, 10x ST, Tumor, Stage II, Diffuse, In-between	D12	Stage II	Diffuse	In-between
+GSM8349875	GSM8349875	Donor 15, 10x ST, Tumor, Stage III, Indeterminate, In-between	D15	Stage III	Indeterminate	In-between
+GSM8349876	GSM8349876	Donor 15, 10x ST, Tumor, Stage III, Indeterminate, Edge	D15	Stage III	Indeterminate	Edge
+GSM8349877	GSM8349877	Donor 16, 10x ST, Tumor, Stage III, Diffuse, Core	D16	Stage III	Diffuse	Core
+GSM8349878	GSM8349878	Donor 16, 10x ST, Tumor, Stage III, Diffuse, In-between	D16	Stage III	Diffuse	In-between
+GSM8349879	GSM8349879	Donor 18, 10x ST, Tumor, Stage III, Diffuse, In-between	D18	Stage III	Diffuse	In-between
+GSM8349880	GSM8349880	Donor 20, 10x ST, Tumor, Stage III, Diffuse, Core	D20	Stage III	Diffuse	Core
+GSM8349881	GSM8349881	Donor 20, 10x ST, Tumor, Stage III, Diffuse, In-between	D20	Stage III	Diffuse	In-between
+GSM8349882	GSM8349882	Donor 21, 10x ST, Tumor, Stage III, Indeterminate, In-between	D21	Stage III	Indeterminate	In-between
+GSM8349883	GSM8349883	Donor 21, 10x ST, Tumor, Stage III, Indeterminate, Edge	D21	Stage III	Indeterminate	Edge
+GSM8349884	GSM8349884	Donor 22, 10x ST, Tumor, Stage I, Diffuse, In-between	D22	Stage I	Diffuse	In-between
+GSM8349885	GSM8349885	Donor 23, 10x ST, Tumor, Stage II, Intestinal, In-between	D23	Stage II	Intestinal	In-between
+GSM8349886	GSM8349886	Donor 24, 10x ST, Tumor, Stage II, Intestinal, In-between	D24	Stage II	Intestinal	In-between
+GSM8349887	GSM8349887	Donor 24, 10x ST, Tumor, Stage II, Intestinal, Edge	D24	Stage II	Intestinal	Edge
+GSM8349888	GSM8349888	Donor 26, 10x ST, Tumor, Stage II, Intestinal, Core	D26	Stage II	Intestinal	Core
+GSM8349889	GSM8349889	Donor 26, 10x ST, Tumor, Stage II, Intestinal, In-between	D26	Stage II	Intestinal	In-between
+GSM8349890	GSM8349890	Donor 26, 10x ST, Tumor, Stage II, Intestinal, Edge	D26	Stage II	Intestinal	Edge
+GSM8349891	GSM8349891	Donor 27, 10x ST, Tumor, Stage II, Intestinal, Core	D27	Stage II	Intestinal	Core
+GSM8349892	GSM8349892	Donor 27, 10x ST, Tumor, Stage II, Intestinal, Edge	D27	Stage II	Intestinal	Edge
+GSM8349893	GSM8349893	Donor 28, 10x ST, Tumor, Stage II, Indeterminate, In-between	D28	Stage II	Indeterminate	In-between
+GSM8349894	GSM8349894	Donor 01, 10x ST, Tumor, Stage I, Intestinal, In-between, Replicate 1	D01	Stage I	Intestinal	In-between
+GSM8349895	GSM8349895	Donor 01, 10x ST, Tumor, Stage I, Intestinal, Edge, Replicate 1	D01	Stage I	Intestinal	Edge
+GSM8349896	GSM8349896	Donor 03, 10x ST, Tumor, Stage III, Intestinal, In-between, Replicate 1	D03	Stage III	Intestinal	In-between
+GSM8349897	GSM8349897	Donor 03, 10x ST, Tumor, Stage III, Intestinal, Edge, Replicate 1	D03	Stage III	Intestinal	Edge
+GSM8349898	GSM8349898	Donor 07, 10x ST, Tumor, Stage III, Indeterminate, Edge, Replicate 1	D07	Stage III	Indeterminate	Edge
+GSM8349899	GSM8349899	Donor 10, 10x ST, Tumor, Stage III, Intestinal, Core, Replicate 1	D10	Stage III	Intestinal	Core
+GSM8349900	GSM8349900	Donor 10, 10x ST, Tumor, Stage III, Intestinal, In-between, Replicate 1	D10	Stage III	Intestinal	In-between
+GSM8349901	GSM8349901	Donor 11, 10x ST, Tumor, Stage III, Indeterminate, Core, Replicate 1	D11	Stage III	Indeterminate	Core
+GSM8349902	GSM8349902	Donor 11, 10x ST, Tumor, Stage III, Indeterminate, Core, Replicate 2	D11	Stage III	Indeterminate	Core
+GSM8349903	GSM8349903	Donor 11, 10x ST, Tumor, Stage III, Indeterminate, In-between, Replicate 1	D11	Stage III	Indeterminate	In-between
+GSM8349904	GSM8349904	Donor 11, 10x ST, Tumor, Stage III, Indeterminate, In-between, Replicate 2	D11	Stage III	Indeterminate	In-between
+GSM8349905	GSM8349905	Donor 15, 10x ST, Tumor, Stage III, Indeterminate, In-between, Replicate 1	D15	Stage III	Indeterminate	In-between
+GSM8349906	GSM8349906	Donor 15, 10x ST, Tumor, Stage III, Indeterminate,  Edge, Replicate 1	D15	Stage III	Indeterminate	Edge
+GSM8349907	GSM8349907	Donor 16, 10x ST, Tumor, Stage III, Diffuse, Core, Replicate 1	D16	Stage III	Diffuse	Core
+GSM8349908	GSM8349908	Donor 16, 10x ST, Tumor, Stage III, Diffuse, Core, Replicate 2	D16	Stage III	Diffuse	Core
+GSM8349909	GSM8349909	Donor 16, 10x ST, Tumor, Stage III, Diffuse, In-between, Replicate 1	D16	Stage III	Diffuse	In-between
+GSM8349910	GSM8349910	Donor 16, 10x ST, Tumor, Stage III, Diffuse, In-between, Replicate 2	D16	Stage III	Diffuse	In-between
+GSM8349911	GSM8349911	Donor 18, 10x ST, Tumor, Stage III, Diffuse, In-between, Replicate 1	D18	Stage III	Diffuse	In-between
+GSM8349912	GSM8349912	Donor 18, 10x ST, Tumor, Stage III, Diffuse, In-between, Replicate 2	D18	Stage III	Diffuse	In-between
+GSM8349913	GSM8349913	Donor 20, 10x ST, Tumor, Stage III, Diffuse, Core, Replicate 1	D20	Stage III	Diffuse	Core
+GSM8349914	GSM8349914	Donor 20, 10x ST, Tumor, Stage III, Diffuse, In-between, Replicate 1	D20	Stage III	Diffuse	In-between
+GSM8349915	GSM8349915	Donor 21, 10x ST, Tumor, Stage III, Indeterminate, In-between, Replicate 1	D21	Stage III	Indeterminate	In-between
+GSM8349916	GSM8349916	Donor 21, 10x ST, Tumor, Stage III, Indeterminate, In-between, Replicate 2	D21	Stage III	Indeterminate	In-between
+GSM8349917	GSM8349917	Donor 21, 10x ST, Tumor, Stage III, Indeterminate, Edge, Replicate 1	D21	Stage III	Indeterminate	Edge
+GSM8349918	GSM8349918	Donor 21, 10x ST, Tumor, Stage III, Indeterminate, Edge, Replicate 2	D21	Stage III	Indeterminate	Edge
+GSM8349919	GSM8349919	Donor 22, 10x ST, Tumor, Stage I, Diffuse, In-between, Replicate 1	D22	Stage I	Diffuse	In-between
+GSM8349920	GSM8349920	Donor 23, 10x ST, Tumor, Stage II, Intestinal, In-between, Replicate 1	D23	Stage II	Intestinal	In-between
+GSM8349921	GSM8349921	Donor 24, 10x ST, Tumor, Stage II, Intestinal, In-between, Replicate 1	D24	Stage II	Intestinal	In-between
+GSM8349922	GSM8349922	Donor 24, 10x ST, Tumor, Stage II, Intestinal, Edge, Replicate 1	D24	Stage II	Intestinal	Edge
+GSM8349923	GSM8349923	Donor 26, 10x ST, Tumor, Stage II, Intestinal, Core, Replicate 1	D26	Stage II	Intestinal	Core
+GSM8349924	GSM8349924	Donor 26, 10x ST, Tumor, Stage II, Intestinal, In-between, Replicate 1	D26	Stage II	Intestinal	In-between
+GSM8349925	GSM8349925	Donor 26, 10x ST, Tumor, Stage II, Intestinal, Edge, Replicate 1	D26	Stage II	Intestinal	Edge
+GSM8349926	GSM8349926	Donor 27, 10x ST, Tumor, Stage II, Intestinal, Core, Replicate 1	D27	Stage II	Intestinal	Core
+GSM8349927	GSM8349927	Donor 27, 10x ST, Tumor, Stage II, Intestinal, In-between, Replicate 1	D27	Stage II	Intestinal	In-between
+GSM8349928	GSM8349928	Donor 27, 10x ST, Tumor, Stage II, Intestinal, In-between, Replicate 2	D27	Stage II	Intestinal	In-between
+GSM8349929	GSM8349929	Donor 27, 10x ST, Tumor, Stage II, Intestinal, Edge, Replicate 1	D27	Stage II	Intestinal	Edge
+GSM8349930	GSM8349930	Donor 28, 10x ST, Tumor, Stage II, Indeterminate, In-between, Replicate 1	D28	Stage II	Indeterminate	In-between
+GSM8349931	GSM8349931	Donor 30, 10x ST, Tumor, Stage III, Diffuse, Core, Replicate 1	D30	Stage III	Diffuse	Core
+GSM8349932	GSM8349932	Donor 30, 10x ST, Tumor, Stage III, Diffuse, Core, Replicate 2	D30	Stage III	Diffuse	Core

@@ -1,0 +1,22 @@
+model	gene	weight	weight_direction	source_doi	provenance
+Ouyang7_2024	EIF4E	0.2082	risk	10.18632/aging.205784	published Cox-score coefficients
+Ouyang7_2024	EXOSC1	0.0556	risk	10.18632/aging.205784	published Cox-score coefficients
+Ouyang7_2024	IARS1	-0.1725	protective	10.18632/aging.205784	published Cox-score coefficients
+Ouyang7_2024	IGFBP1	-0.4039	protective	10.18632/aging.205784	published Cox-score coefficients
+Ouyang7_2024	SPCS1	0.0814	risk	10.18632/aging.205784	published Cox-score coefficients
+Ouyang7_2024	TSPYL2	0.1412	risk	10.18632/aging.205784	published Cox-score coefficients
+Ouyang7_2024	TUBB2A	0.0951	risk	10.18632/aging.205784	published Cox-score coefficients
+NOX514_2026	NOX5	0.95	risk	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed
+NOX514_2026	UMOD	0.59	risk	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed
+NOX514_2026	GABARAPL2	0.59	risk	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed
+NOX514_2026	CYP19A1	0.44	risk	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed
+NOX514_2026	VWF	0.41	risk	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed
+NOX514_2026	BFAR	0.33	risk	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed
+NOX514_2026	NOX4	0.28	risk	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed
+NOX514_2026	PROC	0.24	risk	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed
+NOX514_2026	F5	0.08	risk	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed
+NOX514_2026	BMP4	-0.21	protective	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed
+NOX514_2026	PEX5	-0.32	protective	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed
+NOX514_2026	SEC16A	-0.43	protective	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed
+NOX514_2026	DNAJB2	-0.53	protective	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed
+NOX514_2026	CFP	-1.13	protective	10.1016/j.tranon.2026.102780	Cox coefficients digitized from Figure 4H; no machine-readable coefficient table distributed

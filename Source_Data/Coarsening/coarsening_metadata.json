@@ -1,0 +1,13 @@
+{
+  "seed": 2026112601,
+  "scales_in_spots": [
+    1,
+    7,
+    19,
+    37
+  ],
+  "centers_per_state_max": 40,
+  "block_permutations": 300,
+  "bootstrap_draws": 20000,
+  "score_recalculation": "Raw counts were summed within each nearest-neighbour patch, converted to log1p(CPM), gene-standardized within section and re-scored using the frozen FISUS40, Hallmark glycolysis and cell-cycle definitions."
+}

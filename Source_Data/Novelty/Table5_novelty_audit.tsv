@@ -1,0 +1,10 @@
+Prior knowledge	Increment in this study	Minimal falsification test	Status
+FOXM1 links proliferation and glycolysis	residual G/C and FISUS40 remain after FOXM1/E2F/MYC adjustment	incremental R2 and partial rho	supported after adjustment, not causal independence
+gastric UPR signatures exist	an unsupervised secretory-UPR module and FISUS40 both reproduce in holdouts	discovery-only NMF and fixed-loading projection	supported
+gastric spatial niches exist	FISUS40-residual K persists at donor level after composition/ecotype adjustment	donor bootstrap and independent broad-cell reference	supported
+secretory genes may reflect plasma/chief cells	FISUS40 survives plasma, chief and full-cell adjustment	cell-state regression	supported
+gene selection can create apparent signatures	FISUS40 exceeds expression-matched and selection-aware nulls	2,000 matched nulls; 500 selection permutations	supported
+FISUS40 is a generic glycolytic or proliferative index	bulk G-weighting is quantified, while donor-level spatial G+C+ enrichment reproduces	four-state classification, continuous interaction models and donor bootstrap	supported with a scale boundary
+spatial co-localization may repeat a plasma-cell or TLS niche	FISUS-high G+C+ spots occupy tumour-core/epithelial regions; separate macrophage/CAF enrichment is heterogeneous and TLS support is inconsistent	locked niche archetypes and separate six-neighbour summaries in two cohorts	supported descriptively with a composition boundary
+FISUS40 tracks tumour-normal G+C+ transition	adjusted Delta-FISUS40 is independent of entry or both-axis rise	five-cohort paired transition meta-analysis	not supported
+FISUS40 is malignant-cell intrinsic	inferred malignant cells do not show higher FISUS40	malignant versus non-malignant sensitivity	not established

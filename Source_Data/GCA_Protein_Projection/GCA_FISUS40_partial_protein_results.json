@@ -1,0 +1,334 @@
+{
+  "source": {
+    "doi": "10.1038/s42003-026-10792-x",
+    "accession": "HRA006640",
+    "protein_matrix": "Supplementary Data 2.xlsx",
+    "protein_rows_after_symbol_summary": 4928,
+    "tumor_samples": 128,
+    "normal_samples": 128
+  },
+  "fisus40_coverage": {
+    "covered": 34,
+    "total": 40,
+    "fraction": 0.85,
+    "covered_genes": [
+      "YKT6",
+      "ARCN1",
+      "SEC24D",
+      "RAB9A",
+      "SEC22B",
+      "NAPG",
+      "CD63",
+      "ARFGAP3",
+      "ICA1",
+      "ARF1",
+      "COPB1",
+      "TMED2",
+      "SCAMP3",
+      "RAB2A",
+      "LMAN1",
+      "AP1G1",
+      "LAMP2",
+      "NAPA",
+      "PDIA5",
+      "PDIA6",
+      "SRPRB",
+      "EIF4G1",
+      "PREB",
+      "CALR",
+      "ALDH18A1",
+      "ATP6V0D1",
+      "HYOU1",
+      "SEC11A",
+      "TUBB2A",
+      "SSR1",
+      "ARFGAP1",
+      "YWHAZ",
+      "DNAJC3",
+      "SEC31A"
+    ],
+    "missing_genes_no_imputation": [
+      "YIPF6",
+      "ATP7A",
+      "YIF1A",
+      "SLC30A5",
+      "DNAJB9",
+      "SERP1"
+    ],
+    "complete_tumor_samples_for_covered_proteins": 128,
+    "nonpositive_values": 1,
+    "nonpositive_locations": [
+      {
+        "protein": "TUBB2A",
+        "sample": "T25",
+        "value": 0.0
+      }
+    ]
+  },
+  "tumor_normal": {
+    "n_pairs": 128,
+    "tumor_median": 0.01244415331321847,
+    "normal_median": 0.48861227434261656,
+    "median_paired_difference": -0.3443581871647924,
+    "mean_paired_difference": -0.3789669862496856,
+    "mean_difference_boot_95ci": [
+      -0.5186171251251748,
+      -0.24341895992999163
+    ],
+    "wilcoxon_p": 4.789894947805789e-07,
+    "tumor_gt_normal": 38
+  },
+  "tumor_marker_correlations": {
+    "epithelial": {
+      "rho": 0.5258995605200513,
+      "p": 1.8343806125361172e-10,
+      "ci95": [
+        0.38775272796303795,
+        0.640940185880488
+      ],
+      "n": 128,
+      "proteins": [
+        "EPCAM",
+        "CDH1",
+        "KRT18"
+      ],
+      "fdr_bh": 6.42033214387641e-10
+    },
+    "fibroblast_stroma": {
+      "rho": -0.5552325581395349,
+      "p": 1.03417210520162e-11,
+      "ci95": [
+        -0.6647194607980373,
+        -0.4223975720075743
+      ],
+      "n": 128,
+      "proteins": [
+        "COL1A1",
+        "COL1A2",
+        "COL3A1",
+        "DCN",
+        "LUM",
+        "VIM",
+        "FN1"
+      ],
+      "fdr_bh": 7.23920473641134e-11
+    },
+    "immune": {
+      "rho": -0.08421076725874381,
+      "p": 0.34462316694035283,
+      "ci95": [
+        -0.25403213022055476,
+        0.09064753778920345
+      ],
+      "n": 128,
+      "proteins": [
+        "PTPRC",
+        "LYZ",
+        "C1QB"
+      ],
+      "fdr_bh": 0.4020603614304117
+    },
+    "myeloid": {
+      "rho": -0.06373603735579564,
+      "p": 0.4747670151010767,
+      "ci95": [
+        -0.2346740968316427,
+        0.11102558027262455
+      ],
+      "n": 128,
+      "proteins": [
+        "LYZ",
+        "ITGAM",
+        "CD14",
+        "FCER1G"
+      ],
+      "fdr_bh": 0.4747670151010767
+    },
+    "glycolysis": {
+      "rho": -0.13269089910272844,
+      "p": 0.13540838109916706,
+      "ci95": [
+        -0.2993320163122852,
+        0.04180536138047834
+      ],
+      "n": 128,
+      "proteins": [
+        "GAPDH",
+        "ENO1",
+        "PKM",
+        "LDHA",
+        "ALDOA",
+        "PGK1",
+        "TPI1",
+        "SLC2A1",
+        "HK2",
+        "PFKL",
+        "PFKP"
+      ],
+      "fdr_bh": 0.18957173353883386
+    },
+    "cell_cycle": {
+      "rho": 0.4267418970884453,
+      "p": 5.086820951739905e-07,
+      "ci95": [
+        0.2734590147061009,
+        0.5588876280594998
+      ],
+      "n": 128,
+      "proteins": [
+        "PCNA",
+        "TOP2A",
+        "CDK1"
+      ],
+      "fdr_bh": 8.901936665544833e-07
+    },
+    "epithelial_stromal_immune_balance": {
+      "rho": 0.495370582310932,
+      "p": 2.7703299978597424e-09,
+      "ci95": [
+        0.35210511989311394,
+        0.6159546284631635
+      ],
+      "n": 128,
+      "definition": "epithelial - 0.5*(fibroblast_stroma + immune)",
+      "fdr_bh": 6.4641033283393995e-09
+    }
+  },
+  "sensitivity": {
+    "exclude_TUBB2A_33_proteins": {
+      "epithelial": {
+        "rho": 0.5342027559055118,
+        "p": 8.3576475976095e-11,
+        "ci95": [
+          0.3975200848835595,
+          0.6476937876271567
+        ],
+        "n": 128
+      },
+      "fibroblast_stroma": {
+        "rho": -0.5608633949826038,
+        "p": 5.763615367107609e-12,
+        "ci95": [
+          -0.6692589513824799,
+          -0.4290927865291535
+        ],
+        "n": 128
+      },
+      "glycolysis": {
+        "rho": -0.12851355063175243,
+        "p": 0.1482602763311439,
+        "ci95": [
+          -0.29545805168080636,
+          0.04604699927127956
+        ],
+        "n": 128
+      },
+      "cell_cycle": {
+        "rho": 0.43083340963193556,
+        "p": 3.845704314818013e-07,
+        "ci95": [
+          0.27809099289098194,
+          0.5623253070415035
+        ],
+        "n": 128
+      }
+    },
+    "exclude_sample_T25_127_samples": {
+      "epithelial": {
+        "rho": 0.5179333052118484,
+        "p": 4.486943852384304e-10,
+        "ci95": [
+          0.3778061872890314,
+          0.6348651715304277
+        ],
+        "n": 127
+      },
+      "fibroblast_stroma": {
+        "rho": -0.5494176509186351,
+        "p": 2.2467153467564212e-11,
+        "ci95": [
+          -0.6604210333862428,
+          -0.41491482668376856
+        ],
+        "n": 127
+      },
+      "glycolysis": {
+        "rho": -0.12118602362204724,
+        "p": 0.17471712633792102,
+        "ci95": [
+          -0.2892959621707797,
+          0.05417554622543699
+        ],
+        "n": 127
+      },
+      "cell_cycle": {
+        "rho": 0.4189573959505062,
+        "p": 9.478016349990268e-07,
+        "ci95": [
+          0.2640096387469877,
+          0.5528245996524055
+        ],
+        "n": 127
+      }
+    },
+    "leave_one_protein_out_ranges": {
+      "epithelial": {
+        "min_rho": 0.5121658121223219,
+        "max_rho": 0.5446346822926205,
+        "n_fits": 34
+      },
+      "fibroblast_stroma": {
+        "min_rho": -0.5776586247939938,
+        "max_rho": -0.5411669108221937,
+        "n_fits": 34
+      },
+      "glycolysis": {
+        "min_rho": -0.15053904962461087,
+        "max_rho": -0.12025613440761766,
+        "n_fits": 34
+      },
+      "cell_cycle": {
+        "min_rho": 0.4035146951107855,
+        "max_rho": 0.4446930507233107,
+        "n_fits": 34
+      }
+    }
+  },
+  "multivariable_model": {
+    "intercept": {
+      "beta": 1.324765512014435e-16,
+      "se": 0.033603698666326974,
+      "p": 0.9999999999999969
+    },
+    "epithelial": {
+      "beta": 0.28127417182508696,
+      "se": 0.05859805494244517,
+      "p": 4.545112740518085e-06
+    },
+    "fibroblast_stroma": {
+      "beta": -0.19439837420718137,
+      "se": 0.05172024869829157,
+      "p": 0.0002635103832712942
+    },
+    "immune": {
+      "beta": 0.22082985984280892,
+      "se": 0.0631416326271788,
+      "p": 0.0006562320991702037
+    },
+    "glycolysis": {
+      "beta": -0.10352422014697116,
+      "se": 0.07269959415973759,
+      "p": 0.15699915638532272
+    },
+    "cell_cycle": {
+      "beta": 0.15219220808517636,
+      "se": 0.05087515721562663,
+      "p": 0.00336003242362568
+    },
+    "r2": 0.43478293289081704
+  },
+  "scoring": {
+    "primary": "equal-weight mean of tumour-standardised protein z-scores",
+    "sensitivity": "paired NAT uses the same tumour means and SDs"
+  }
+}

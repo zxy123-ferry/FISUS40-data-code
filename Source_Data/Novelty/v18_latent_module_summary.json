@@ -1,0 +1,23 @@
+{
+  "cohorts": [
+    "GSE130823",
+    "GSE15459",
+    "GSE164166",
+    "GSE5081",
+    "GSE54129",
+    "GSE55696",
+    "GSE60662",
+    "GSE66229",
+    "GSE87666"
+  ],
+  "candidate_genes": 175,
+  "stable_genes_measured_in_8_of_9": 169,
+  "selected_k": 5,
+  "selected_component": 1,
+  "selected_component_discovery_rho": 0.16307006773798138,
+  "selected_component_fisus_gene_overlap": 40,
+  "holdout_min_residual_rho": 0.18951612903225803,
+  "holdout_max_residual_rho": 0.4134249372070221,
+  "holdout_min_fisus_rho": 0.7891619991672375,
+  "holdout_max_fisus_rho": 0.8996867039935282
+}

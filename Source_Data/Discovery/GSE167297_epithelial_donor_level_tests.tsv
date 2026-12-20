@@ -1,0 +1,11 @@
+comparison	metric	n_donors	paired_mean_delta	paired_median_delta	positive_donors	negative_donors	wilcoxon_exact_p
+Superficial+Deep_vs_Normal	FOXM1_signature	4	-0.07170094247319128	-0.04220184734495558	2	2	0.625
+Superficial+Deep_vs_Normal	G	4	-0.06906005781229077	-0.038044743922859434	0	4	0.125
+Superficial+Deep_vs_Normal	C	4	-0.11666912600257971	-0.14278004058436952	2	2	0.875
+Superficial+Deep_vs_Normal	K_leave_signature_out	4	-0.0938931666188018	-0.050039541403122195	2	2	0.875
+Superficial+Deep_vs_Normal	Epi	4	1.1909669586901055	1.4136413940572954	4	0	0.125
+Deep_vs_Superficial	FOXM1_signature	5	0.14012831904474382	0.2010194007031494	4	1	0.625
+Deep_vs_Superficial	G	5	0.12314060884062547	0.35278991357987477	3	2	0.3125
+Deep_vs_Superficial	C	5	0.1904557494782636	0.4314492491275544	3	2	0.8125
+Deep_vs_Superficial	K_leave_signature_out	5	0.10667973513369997	0.4149852511101836	3	2	0.8125
+Deep_vs_Superficial	Epi	5	0.4465594490042351	0.530163986752576	3	2	0.3125

@@ -1,0 +1,2 @@
+n_pairs	var_delta_G	var_delta_C	covariance	correlation	PC1_variance_fraction	PC1_loading_G	PC1_loading_C	shared_covariance_fraction_of_total_gc_variance
+235	1.282175769200183	0.9216124886938041	0.6487191570403874	0.5967724488040937	0.7983862244020469	0.7071067811865475	0.7071067811865475	0.37056679635245476

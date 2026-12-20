@@ -1,0 +1,7 @@
+{
+  "workspace_root": "/path/to/FISUS40_WORKSPACE",
+  "raw_data_root": "/path/to/public/expression/data",
+  "derived_data_root": "/path/to/upstream/derived/results",
+  "output_root": "/path/to/writable/output",
+  "fisus40_manifest": "Manifests/FISUS40_frozen_genes.tsv"
+}

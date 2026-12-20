@@ -1,0 +1,47 @@
+{
+  "seed": 2026120101,
+  "permutations": 20000,
+  "bootstrap_draws": 2000,
+  "scales": [
+    "spot_1",
+    "patch_7",
+    "patch_19",
+    "patch_37",
+    "donor_spatial_pseudobulk"
+  ],
+  "paired_scales": [
+    "spot_1",
+    "patch_7",
+    "patch_19",
+    "patch_37",
+    "donor_spatial_pseudobulk",
+    "donor_bulk"
+  ],
+  "paired_donors": [
+    "D01",
+    "D09",
+    "D10",
+    "D11",
+    "D15",
+    "D16",
+    "D18",
+    "D21",
+    "D23",
+    "D24",
+    "D26",
+    "D27"
+  ],
+  "spatial_metadata": {
+    "source": "reused donor-level scores",
+    "n_donors": 20
+  },
+  "bulk_coverage": {
+    "bulk_samples": 16,
+    "bulk_donors": 12,
+    "bulk_genes": 58827,
+    "fisus_genes_present": 40
+  },
+  "score_definition": "Genes were log1p-CPM transformed within each section/patch, then z-scored across all observations at a given scale; FISUS40 is the equal-weight mean of the 40 frozen genes. Donor summaries average all spot or patch observations equally within donor and scale. Donor pseudobulk sums all captured counts within donor.",
+  "adjustment": "Composition-adjusted models use FOXM1, epithelial, plasma, chief, immune and stromal scores when n>=17; otherwise a reduced epithelial/immune/stromal adjustment is used. Models with fewer than three donors in a binary clinical stratum are not estimated.",
+  "effect_definition": "Primary effects are raw differences in the mean FISUS40 score; standardized_effect divides by the donor-level outcome SD within the analysis set and is secondary. Scale contrasts are later-scale minus earlier-scale raw effects."
+}

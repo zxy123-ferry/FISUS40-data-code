@@ -1,0 +1,23 @@
+{
+  "bulk_cohorts": [
+    "GSE84437",
+    "GSE208099",
+    "TCGA-STAD"
+  ],
+  "spatial_cohorts": [
+    "GSE270678",
+    "GSE251950"
+  ],
+  "bulk_states": [
+    "G+C+",
+    "G+C-",
+    "G-C+",
+    "G-C-"
+  ],
+  "spatial_neighbor_graph": "complete_section_all_spots",
+  "spatial_niche_focal_spots": "G+C+",
+  "spatial_section_rows": 82,
+  "spatial_donor_tests": 6,
+  "spatial_niche_summary_rows": 16,
+  "spatial_graph_audit_rows": 82
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+config.local.json
+outputs/
+*.h5ad
+*.rds
+*.RData
+*.loom
+.Rhistory
+.Rproj.user/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+{
+  "fisus_genes": 40,
+  "ers289_genes_parsed": 289,
+  "holdouts": [
+    "GSE84437",
+    "GSE208099",
+    "TCGA-STAD"
+  ],
+  "head_to_head_rows": 21,
+  "leave_one_gene_rows": 120,
+  "matched_null_rows": 3,
+  "cell_adjustment_rows": 15
+}

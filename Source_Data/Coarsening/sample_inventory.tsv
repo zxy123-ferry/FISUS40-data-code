@@ -1,0 +1,18 @@
+series	role	source_files	sample_accessions	sample_titles	clinical_or_sample_fields	patient_identifier_available
+GSE66229	paired; discovery	1	400	400	patient; tissue	yes
+GSE13911	paired	1	69	69	--; MSI; MSS; NORMAL; TUMOR	not encoded
+GSE65801	paired	1	64	64	gender; subject; tissue	yes
+GSE51575	paired	1	52	52	Sex; age; ebv; her2+; histology; lauren type; tissue; tumor stage	not encoded
+GSE33335	paired	1	50	50	age; differentiation; disease state; gender; histopathology; tissue type; tumor stage	not encoded
+GSE214293	paired	1	50	50	age(years); gender; genotype; tissue; tumor stage	not encoded
+GSE130823	discovery	1	94	94	age; gender; tissue	not encoded
+GSE15459	discovery	1	200	200	tissue	not encoded
+GSE164166	discovery	2	24	24	source; tissue; tissue type	not encoded
+GSE5081	discovery	1	32	32	Age; Gender; Tissue	not encoded
+GSE54129	discovery	1	132	132	tissue	not encoded
+GSE55696	discovery	1	77	77	age; disease state; gender; tissue	not encoded
+GSE60662	discovery	1	16	16	tissue	not encoded
+GSE87666	discovery	1	22	22	age; gender; individual; pathological stage; tissue	not encoded
+GSE84437	holdout	1	483	483	Sex; age; death; duration overall survival; pnstage; ptstage; tissue	not encoded
+GSE208099	holdout	1	32	32	gender; tissue	not encoded
+TCGA-STAD	holdout	1	415	415	sample-level clinical metadata not evaluated in this audit	TCGA barcode

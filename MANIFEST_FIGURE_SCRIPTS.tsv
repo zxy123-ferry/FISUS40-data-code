@@ -1,0 +1,17 @@
+display_item	canonical_script_or_callable
+Figure1	Analysis_Code/06_figures/build_figure1_v32.R
+Figure2	Analysis_Code/06_figures/build_figures_5_to_6_v32.py::build_figure2
+Figure3	Analysis_Code/06_figures/build_figures_5_to_6_v32.py::build_figure3
+Figure4	Analysis_Code/06_figures/build_figures_5_to_6_v32.py::build_figure4
+Figure5	Analysis_Code/06_figures/build_figures_5_to_6_v32.py
+Figure6	Analysis_Code/06_figures/build_figures_5_to_6_v32.py
+Figure7	Analysis_Code/05_clinical_and_scale/plot_figure7.py
+Figure8	Analysis_Code/05_clinical_and_scale/plot_figure8.py
+Figure9	Analysis_Code/06_figures/build_figure9_v32.py
+FigureS1	Analysis_Code/06_figures/build_s1_v32.py::figure3
+FigureS5	Analysis_Code/06_figures/build_s5_v32.py::figure10
+FigureS7	Analysis_Code/06_figures/build_s7_v32.py::spatial_taxonomy
+FigureS9	Analysis_Code/06_figures/build_s9_s11_v32.py::niche_archetype
+FigureS11	Analysis_Code/06_figures/build_s9_s11_v32.py::paired_transition
+FigureS14	Analysis_Code/06_figures/build_s14_v32.py
+SupplementaryProteinProjection	Analysis_Code/07_protein_projection/build_supplementary_protein_report.py

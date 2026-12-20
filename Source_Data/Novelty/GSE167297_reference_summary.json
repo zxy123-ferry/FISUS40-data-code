@@ -1,0 +1,15 @@
+{
+  "genes": 32734,
+  "cell_types": [
+    "epithelial",
+    "chief",
+    "plasma",
+    "B_cell",
+    "T_cell",
+    "myeloid",
+    "fibroblast",
+    "endothelial"
+  ],
+  "assigned_cells": 20950,
+  "total_cells": 30365
+}

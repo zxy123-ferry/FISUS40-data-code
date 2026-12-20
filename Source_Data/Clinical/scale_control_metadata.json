@@ -1,0 +1,14 @@
+{
+  "seed": 2026113001,
+  "scales_in_spots": [
+    1,
+    7,
+    19,
+    37
+  ],
+  "random_patch_replicates": 3,
+  "random_signature_draws": 20,
+  "bootstrap_draws": 10000,
+  "random_patch_matching": "Random non-center spot sets were sampled within each section to match the observed patch size and total-count decile composition. Cell-state composition was addressed in a separate adjusted sensitivity analysis.",
+  "hallmark_note": "Forty-five measurable Hallmark programmes with at least five genes represented in the shared spatial panel were ranked at each coarsening scale."
+}

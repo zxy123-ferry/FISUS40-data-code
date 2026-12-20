@@ -1,0 +1,18 @@
+panel	item	status	manuscript_anchor
+Bulk tissue	G-weighted FISUS40	supported	Table 4
+Bulk tissue	No bulk-exclusive G+C+ split	supported	Table 4
+Local spatial state	Higher G+C+ estimate	supported	Figure 5 and Table 4
+Local spatial state	Scale-dependent local enrichment	supported	Figure 6 and Table 6
+Tissue coarsening	Effect magnitude decreases	supported	Figure 6 and Table 6
+Tissue coarsening	Positive adjusted contrast retained	supported	Figure 6D and Statistics
+Supported	Scale-dependent G+C+ contrast	supported	Figures 5-7
+Supported	Composition-adjusted local effect	supported	Figure 6D and Statistics
+Supported	Donor-level inference	supported	Figure 5B
+Supported	Bulk and holdout replication	supported	Figure 3 and Tables 2-3
+Bounds of interpretation	Random-patch-specific enrichment	not supported	Table 7
+Bounds of interpretation	Unique local niche	not established	Adjacency and cross-signature boundaries
+Bounds of interpretation	FISUS40-specific enrichment	not established	Figures 4 and 7
+Not supported	Causal pathway	not supported	Limitations
+Not supported	Malignant-cell autonomy	not supported	Limitations
+Not supported	Clinical classifier	not supported	Figures 8-9
+Not supported	Bulk-exclusive G+C+ state	not supported	Table 4

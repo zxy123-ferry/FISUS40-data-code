@@ -1,0 +1,7 @@
+cohort	model	n_genes_expected	n_genes_available	missing_genes	resolved_aliases
+GSE84437	Ouyang7_2024	7	7		IARS1=IARS
+GSE84437	NOX514_2026	14	14		
+GSE208099	Ouyang7_2024	7	7		
+GSE208099	NOX514_2026	14	14		
+TCGA-STAD	Ouyang7_2024	7	7		
+TCGA-STAD	NOX514_2026	14	14		

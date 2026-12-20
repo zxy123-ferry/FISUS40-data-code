@@ -1,0 +1,170 @@
+gene	selection_frequency	program
+CCL2	0.31	UPR
+CNOT4	0.306	UPR
+BNIP3	0.304	Protein Secretion
+ZBTB17	0.302	UPR
+PPT1	0.3	Protein Secretion
+ABCA1	0.292	Protein Secretion
+TSPYL2	0.29	UPR
+GNAS	0.29	Protein Secretion
+ATP6V1H	0.288	Protein Secretion
+KHSRP	0.288	UPR
+DST	0.286	Protein Secretion
+SSPN	0.284	Protein Secretion
+SH3GL2	0.28	Protein Secretion
+ATF4	0.28	UPR
+STX16	0.28	Protein Secretion
+KIF1B	0.278	Protein Secretion
+CXXC1	0.278	UPR
+SEC31A	0.276	UPR
+EXOSC2	0.276	UPR
+WIPI1	0.276	UPR
+GLA	0.276	Protein Secretion
+PAIP1	0.272	UPR
+FKBP14	0.272	UPR
+ARFGEF2	0.272	Protein Secretion
+DCTN1	0.27	UPR
+ASNS	0.27	UPR
+CLTA	0.27	Protein Secretion
+CAV2	0.268	Protein Secretion
+CEBPB	0.264	UPR
+SNX2	0.264	Protein Secretion
+M6PR	0.262	Protein Secretion
+AP2S1	0.262	Protein Secretion
+MON2	0.26	Protein Secretion
+CNOT2	0.26	UPR
+WFS1	0.26	UPR
+EIF4A2	0.258	UPR
+SCRN1	0.258	Protein Secretion
+EXOSC9	0.258	UPR
+DNM1L	0.256	Protein Secretion
+ATF3	0.256	UPR
+MAPK1	0.256	Protein Secretion
+AP2B1	0.256	Protein Secretion
+ATP6V1B1	0.256	Protein Secretion
+SERP1	0.254	UPR
+EIF2AK3	0.254	UPR
+ERGIC3	0.252	Protein Secretion
+ATP6V0D1	0.252	UPR
+DDX10	0.252	UPR
+CLCN3	0.25	Protein Secretion
+SCAMP3	0.25	Protein Secretion
+IGFBP1	0.25	UPR
+BAG3	0.25	UPR
+XBP1	0.25	UPR
+CHAC1	0.248	UPR
+EDC4	0.248	UPR
+TATDN2	0.248	UPR
+HERPUD1	0.248	UPR
+EXOSC10	0.246	UPR
+GALC	0.246	Protein Secretion
+OCRL	0.246	Protein Secretion
+PSAT1	0.246	UPR
+AP3B1	0.244	Protein Secretion
+SPCS3	0.244	UPR
+LAMP2	0.244	Protein Secretion
+RPS14	0.244	UPR
+SHC1	0.244	UPR
+ERN1	0.244	UPR
+VPS45	0.244	Protein Secretion
+ARFGEF1	0.242	Protein Secretion
+ATF6	0.242	UPR
+IFIT1	0.242	UPR
+NAPA	0.242	Protein Secretion
+GBF1	0.242	Protein Secretion
+EIF4G1	0.24	UPR
+ARFGAP1	0.24	UPR
+LMAN1	0.24	Protein Secretion
+ATP7A	0.24	Protein Secretion
+ICA1	0.238	Protein Secretion
+STX12	0.238	Protein Secretion
+SGMS1	0.238	Protein Secretion
+EXOSC1	0.238	UPR
+SCAMP1	0.238	Protein Secretion
+PARN	0.238	UPR
+NFYB	0.238	UPR
+CLTC	0.238	Protein Secretion
+VAMP4	0.236	Protein Secretion
+SDAD1	0.234	UPR
+POP4	0.234	UPR
+GEMIN4	0.234	UPR
+CD63	0.234	Protein Secretion
+DNAJC3	0.232	UPR
+HSP90B1	0.232	UPR
+IGF2R	0.232	Protein Secretion
+GOSR2	0.23	UPR
+SPCS1	0.23	UPR
+ARF1	0.23	Protein Secretion
+TPD52	0.23	Protein Secretion
+CEBPG	0.228	UPR
+YKT6	0.228	Protein Secretion
+TMX1	0.228	Protein Secretion
+DCP2	0.228	UPR
+STAM	0.228	Protein Secretion
+DCP1A	0.226	UPR
+NFYA	0.226	UPR
+ALDH18A1	0.226	UPR
+AP2M1	0.226	Protein Secretion
+AP1G1	0.224	Protein Secretion
+PREB	0.224	UPR
+TMED10	0.224	Protein Secretion
+TOM1L1	0.224	Protein Secretion
+RAB14	0.224	Protein Secretion
+SNAP23	0.222	Protein Secretion
+NOP14	0.222	UPR
+SLC1A4	0.222	UPR
+CTSC	0.222	Protein Secretion
+EDEM1	0.222	UPR
+CALR	0.222	UPR
+KRT18	0.22	Protein Secretion
+CNOT6	0.22	UPR
+EIF4EBP1	0.22	UPR
+TUBB2A	0.218	UPR
+USO1	0.218	Protein Secretion
+GOLGA4	0.216	Protein Secretion
+VAMP3	0.216	Protein Secretion
+TMED2	0.216	Protein Secretion
+DNAJA4	0.216	UPR
+RPS6KA3	0.216	Protein Secretion
+FUS	0.214	UPR
+DNAJB9	0.214	UPR
+TSG101	0.214	Protein Secretion
+RAB22A	0.212	Protein Secretion
+COPE	0.212	Protein Secretion
+STX7	0.212	Protein Secretion
+TSPAN8	0.212	Protein Secretion
+YWHAZ	0.21	UPR
+COPB1	0.21	Protein Secretion
+IMP3	0.21	UPR
+PDIA5	0.21	UPR
+ARFGAP3	0.21	Protein Secretion
+SSR1	0.21	UPR
+EXOC2	0.21	UPR
+BET1	0.21	Protein Secretion
+SEC11A	0.208	UPR
+BANF1	0.208	UPR
+PDIA6	0.206	UPR
+HSPA9	0.206	UPR
+ATP1A1	0.204	Protein Secretion
+HYOU1	0.204	UPR
+YIPF6	0.204	Protein Secretion
+VAMP7	0.204	Protein Secretion
+VPS4B	0.2	Protein Secretion
+ARCN1	0.2	Protein Secretion
+RER1	0.2	Protein Secretion
+LSM1	0.2	UPR
+RAB5A	0.2	Protein Secretion
+RAB9A	0.2	Protein Secretion
+CLN5	0.2	Protein Secretion
+SLC30A5	0.198	UPR
+LSM4	0.196	UPR
+EXOSC4	0.196	UPR
+ARFIP1	0.194	Protein Secretion
+SEC22B	0.19	Protein Secretion
+SEC24D	0.186	Protein Secretion
+RAB2A	0.184	Protein Secretion
+SRPRB	0.182	UPR
+NAPG	0.182	Protein Secretion
+EIF4A3	0.176	UPR
+ADAM10	0.176	Protein Secretion
+YIF1A	0.174	UPR

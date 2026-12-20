@@ -1,0 +1,41 @@
+overall_rank	program	gene	protein_detected	included_primary	note
+1	Protein Secretion	YIPF6	no	no	not measured; no imputation
+2	Protein Secretion	YKT6	yes	yes	measured; z-score across 128 tumours
+3	Protein Secretion	ARCN1	yes	yes	measured; z-score across 128 tumours
+4	Protein Secretion	SEC24D	yes	yes	measured; z-score across 128 tumours
+5	Protein Secretion	RAB9A	yes	yes	measured; z-score across 128 tumours
+6	Protein Secretion	SEC22B	yes	yes	measured; z-score across 128 tumours
+7	Protein Secretion	NAPG	yes	yes	measured; z-score across 128 tumours
+8	Protein Secretion	CD63	yes	yes	measured; z-score across 128 tumours
+9	Protein Secretion	ARFGAP3	yes	yes	measured; z-score across 128 tumours
+10	Protein Secretion	ICA1	yes	yes	measured; z-score across 128 tumours
+11	Protein Secretion	ARF1	yes	yes	measured; z-score across 128 tumours
+12	Protein Secretion	COPB1	yes	yes	measured; z-score across 128 tumours
+13	Protein Secretion	TMED2	yes	yes	measured; z-score across 128 tumours
+14	Protein Secretion	SCAMP3	yes	yes	measured; z-score across 128 tumours
+15	Protein Secretion	RAB2A	yes	yes	measured; z-score across 128 tumours
+16	Protein Secretion	LMAN1	yes	yes	measured; z-score across 128 tumours
+17	Protein Secretion	ATP7A	no	no	not measured; no imputation
+18	Protein Secretion	AP1G1	yes	yes	measured; z-score across 128 tumours
+19	Protein Secretion	LAMP2	yes	yes	measured; z-score across 128 tumours
+20	Protein Secretion	NAPA	yes	yes	measured; z-score across 128 tumours
+21	UPR	YIF1A	no	no	not measured; no imputation
+22	UPR	PDIA5	yes	yes	measured; z-score across 128 tumours
+23	UPR	PDIA6	yes	yes	measured; z-score across 128 tumours
+24	UPR	SRPRB	yes	yes	measured; z-score across 128 tumours
+25	UPR	EIF4G1	yes	yes	measured; z-score across 128 tumours
+26	UPR	PREB	yes	yes	measured; z-score across 128 tumours
+27	UPR	CALR	yes	yes	measured; z-score across 128 tumours
+28	UPR	ALDH18A1	yes	yes	measured; z-score across 128 tumours
+29	UPR	SLC30A5	no	no	not measured; no imputation
+30	UPR	ATP6V0D1	yes	yes	measured; z-score across 128 tumours
+31	UPR	DNAJB9	no	no	not measured; no imputation
+32	UPR	HYOU1	yes	yes	measured; z-score across 128 tumours
+33	UPR	SEC11A	yes	yes	measured; z-score across 128 tumours
+34	UPR	SERP1	no	no	not measured; no imputation
+35	UPR	TUBB2A	yes	yes	measured; z-score across 128 tumours
+36	UPR	SSR1	yes	yes	measured; z-score across 128 tumours
+37	UPR	ARFGAP1	yes	yes	measured; z-score across 128 tumours
+38	UPR	YWHAZ	yes	yes	measured; z-score across 128 tumours
+39	UPR	DNAJC3	yes	yes	measured; z-score across 128 tumours
+40	UPR	SEC31A	yes	yes	measured; z-score across 128 tumours

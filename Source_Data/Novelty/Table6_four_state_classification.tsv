@@ -1,0 +1,19 @@
+Comparison	Cohort	Result	Interpretation
+G+C+ vs G+C-	TCGA-STAD	median 0.085 vs 0.146; p=0.295	No exclusive G+C+ enrichment in bulk
+G+C+ vs G-C-	TCGA-STAD	median 0.085 vs -0.338; FDR=1.53e-17	FISUS40 separates G-positive from G-negative
+G+C+ vs G+C-	GSE84437	median 0.267 vs -0.297; FDR=1.30e-19	Positive but cohort-sensitive
+Cell-state base to G/C/K/G-by-C	GSE84437 / TCGA-STAD	repeated CV AUC 0.958 to 0.9965 / 0.675 to 0.9930	State-defining variables provide most discrimination
+Add FISUS40 after G/C/K/G-by-C	GSE84437 / TCGA-STAD	Delta CV AUC 0.00040 / 0.00002	No meaningful incremental discrimination
+Unpenalized FISUS40 coefficient	GSE84437	OR 18,418; 95% CI 305-1,110,641	Near-complete separation; not an effect size
+G+C+ vs G+C-	GSE270678	donor difference 0.219; 95% CI 0.199-0.238; 20/20 positive	Primary donor-level enrichment
+G+C+ vs G-C+	GSE270678	donor difference 0.221; 95% CI 0.200-0.240; 20/20 positive	Primary donor-level enrichment
+G+C+ vs G+C-	GSE251950	donor difference 0.232; 95% CI 0.144-0.337; 10/10 positive	Independent donor-level enrichment
+G+C+ vs G-C+	GSE251950	donor difference 0.327; 95% CI 0.263-0.395; 10/10 positive	Independent donor-level enrichment
+G+C+ vs G+C-, reference-adjusted	GSE270678	donor difference 0.138; 95% CI 0.118-0.160; 20/20 positive	Robust to GSE134520 broad-cell markers
+G+C+ vs G-C+, reference-adjusted	GSE270678	donor difference 0.137; 95% CI 0.110-0.164; 20/20 positive	Robust to GSE134520 broad-cell markers
+G+C+ vs G+C-, reference-adjusted	GSE251950	donor difference 0.162; 95% CI 0.109-0.233; 10/10 positive	Independent-reference sensitivity
+G+C+ vs G-C+, reference-adjusted	GSE251950	donor difference 0.245; 95% CI 0.202-0.294; 10/10 positive	Independent-reference sensitivity
+Continuous G-by-C interaction	GSE270678	beta=-0.031; 95% CI -0.039 to -0.022; Delta R2=0.0025	Categorical enrichment, not synergy
+Continuous G-by-C interaction	GSE251950	beta=-0.031; 95% CI -0.062 to 0.00004; Delta R2=0.0017	No positive synergy
+Paired entry into G+C+	Five cohorts	meta difference=-0.019; 95% CI -0.253 to 0.215	No transition-specific increase
+FISUS-high G+C+ niche	GSE270678 + GSE251950	four-archetype donor difference positive in 20/20 and 10/10	Combined tumour-core/epithelial/myeloid-CAF archetype; component-level support heterogeneous

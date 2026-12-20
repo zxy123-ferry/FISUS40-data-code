@@ -1,0 +1,11 @@
+Model	Set	n	FISUS partial rho (p)	Incremental R2	CV delta R2	Delta AIC / Delta BIC
+Ouyang 7-gene UPR	GSE84437	483	0.146 (p=0.0013)	0.021	0.028	8.36 / 4.18
+NOX5 14-gene ERS	GSE84437	483	0.093 (p=0.04)	0.009	0.007	2.24 / -1.94
+Ouyang 7-gene UPR	GSE208099	32	0.262 (p=0.14)	0.069	-0.027	0.28 / -1.18
+NOX5 14-gene ERS	GSE208099	32	0.228 (p=0.21)	0.052	-0.008	-0.30 / -1.77
+Ouyang 7-gene UPR	TCGA-STAD	415	0.318 (p=9.9e-12)	0.100	0.097	42.25 / 38.22
+NOX5 14-gene ERS	TCGA-STAD	415	0.319 (p=9.1e-12)	0.100	0.095	42.39 / 38.36
+Ouyang 7-gene UPR	Pooled, cohort-stratified	930	0.230 (p=6.2e-13)	0.053	0.038	48.67 / 43.83
+NOX5 14-gene ERS	Pooled, cohort-stratified	930	0.200 (p=5.7e-10)	0.039	0.005	35.85 / 31.02
+Ouyang 7-gene UPR	Leave one cohort out	447-898	0.152-0.315 (all p<=0.00049)	0.023-0.098	See Figure 13	10.12 to 46.41 / 5.87 to 41.61
+NOX5 14-gene ERS	Leave one cohort out	447-898	0.106-0.313 (all p<=0.016)	0.011-0.097	See Figure 13	3.83 to 44.16 / -0.41 to 40.06

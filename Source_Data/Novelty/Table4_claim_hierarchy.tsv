@@ -1,0 +1,18 @@
+Claim	Evidence	Status
+G and C pass co-primary correction	235 pairs	Supported
+Continuous G persists after baseline adjustment	Baseline model	Attenuated for G; supported for C
+FOXM1 depletion shifts BDI	GSE197571	Supported; small n
+FISUS40 exceeds prior UPR signatures	GSE84437 and TCGA-STAD	Supported against UPR-only comparators
+FISUS40 exceeds matched and selection-aware nulls	Three holdouts	Supported; selection-aware p=0.016
+FISUS40 persists after cell-compartment adjustment	GSE84437 and TCGA-STAD	Supported
+FISUS40 persists in epithelial cells	GSE167297	Directional support; donor p=0.0625
+A discovery-only latent module reproduces FISUS40	Nine discovery cohorts; three holdouts	Supported
+FISUS40 defines a composition/ecotype-adjusted spatial niche	GSE270678 and GSE251950	Supported after donor-level and independent-reference correction
+FISUS40 is exclusively G+C+ in bulk tissue	TCGA-STAD and GSE208099 state contrasts	Not supported; G-weighted
+FISUS40 is higher in G+C+ spots after adjustment	GSE270678 and GSE251950	Supported at donor level
+G and C act synergistically on FISUS40	Continuous G-by-C interaction	Not supported; interaction is small and negative
+G+C+ is a tumour-normal transition marker	Five paired cohorts, 203 pairs	Not supported; both adjusted contrasts are null
+FISUS-high G+C+ spots occupy a tumour-core/epithelial-associated niche	Locked two- and four-archetype analyses	Supported descriptively; macrophage/CAF signal heterogeneous
+FISUS40 is malignant-cell autonomous	Arm-level CNV sensitivity	Not established
+FISUS40 is a progression or clinical marker	Paired transition and no clinical validation	Not supported
+FISUS40 is causally required	No functional perturbation of the full programme	Not established

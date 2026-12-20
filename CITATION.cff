@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this data and code archive, please cite the associated manuscript and this repository."
+title: "Scale Calibration of a Secretory/UPR Readout in Gastric Cancer: Data and Code"
+type: software
+version: "1.5.0"
+date-released: "2026-12-19"
+license: "CC-BY-4.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25436959"
+    description: "Archived data and code release"
+authors:
+  - family-names: "Zheng"
+    given-names: "Qianyue"
+  - family-names: "Deng"
+    given-names: "Kailin"
+  - family-names: "Wang"
+    given-names: "Zijian"
+  - family-names: "Yu"
+    given-names: "Dongyang"
+  - family-names: "Sun"
+    given-names: "Heyuan"
+    email: "2227626270@qq.com"
+  - family-names: "Niu"
+    given-names: "Siying"
+  - family-names: "Song"
+    given-names: "Xintong"
+  - family-names: "Zhang"
+    given-names: "Yang"
+    email: "yangzhang83@163.com"
+keywords:
+  - "gastric cancer"
+  - "FISUS40"
+  - "spatial transcriptomics"
+  - "secondary analysis"
+  - "tissue-scale calibration"
+  - "secretory UPR"

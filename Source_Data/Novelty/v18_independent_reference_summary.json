@@ -1,0 +1,56 @@
+{
+  "reference": "GSE134520",
+  "model": "donor-specific OLS of FISUS40 on state plus independent broad-cell marker scores",
+  "marker_counts": {
+    "epithelial": 200,
+    "immune": 200,
+    "stromal": 200
+  },
+  "spatial_cells_scored": 136022,
+  "summary": [
+    {
+      "cohort": "GSE251950",
+      "comparison": "G+C+_minus_G+C-",
+      "n_donors": 10,
+      "mean_unadjusted_difference": 0.23190037475201536,
+      "mean_reference_adjusted_difference": 0.16204665060198514,
+      "bootstrap_ci_low": 0.10942390665676179,
+      "bootstrap_ci_high": 0.23287554484507242,
+      "positive_donors": 10,
+      "wilcoxon_p": 0.001953125
+    },
+    {
+      "cohort": "GSE251950",
+      "comparison": "G+C+_minus_G-C+",
+      "n_donors": 10,
+      "mean_unadjusted_difference": 0.32719276891821136,
+      "mean_reference_adjusted_difference": 0.2445982246981076,
+      "bootstrap_ci_low": 0.20225595013721492,
+      "bootstrap_ci_high": 0.29433032514855606,
+      "positive_donors": 10,
+      "wilcoxon_p": 0.001953125
+    },
+    {
+      "cohort": "GSE270678",
+      "comparison": "G+C+_minus_G+C-",
+      "n_donors": 20,
+      "mean_unadjusted_difference": 0.21869383749078306,
+      "mean_reference_adjusted_difference": 0.13835378336605633,
+      "bootstrap_ci_low": 0.11798438738778731,
+      "bootstrap_ci_high": 0.16010555900336668,
+      "positive_donors": 20,
+      "wilcoxon_p": 1.9073486328125e-06
+    },
+    {
+      "cohort": "GSE270678",
+      "comparison": "G+C+_minus_G-C+",
+      "n_donors": 20,
+      "mean_unadjusted_difference": 0.22052435170563203,
+      "mean_reference_adjusted_difference": 0.13670490886804376,
+      "bootstrap_ci_low": 0.10993787319938195,
+      "bootstrap_ci_high": 0.16430814926319495,
+      "positive_donors": 20,
+      "wilcoxon_p": 1.9073486328125e-06
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+cohort	top_archetype	n_donors	mean_fraction_difference	median_fraction_difference	positive_donors	wilcoxon_p
+GSE270678	1	20	0.18758455054115133	0.17897118361514652	20	1.9073486328125e-06
+GSE251950	1	10	0.13866989712884606	0.11153143238941188	8	0.009765625

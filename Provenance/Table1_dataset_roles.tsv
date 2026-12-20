@@ -1,0 +1,8 @@
+Dataset group	Platform	Material	n	Role
+GSE66229, GSE13911, GSE65801, GSE51575, GSE33335, GSE214293	microarray, exon array and RNA-seq	tumour-normal pairs	235 pairs	co-primary G/C
+GSE130823, GSE15459, GSE164166, GSE5081, GSE54129, GSE55696, GSE60662, GSE66229, GSE87666	mixed bulk platforms	cross-sectional or paired bulk tissue	12-400 samples	residual-K discovery
+GSE84437, TCGA-STAD, GSE208099	microarray and RNA-seq	483 and 415 tumours; 16 paired tumour-background-normal biopsies (8 M, 8 SM)	930	frozen validation
+GSE197571, GSE75243	RNA-seq and exon array	FOXM1 KO/WT/Con/RNF112; siFOXM1 versus SCR	12 and 4	FOXM1 perturbation
+GSE167297	scRNA-seq	normal, superficial and deep gastric tissue	14 samples	epithelial context
+GSE134520	scRNA-seq	gastric lesions	56,066 cells	independent broad-cell reference
+GSE270678, GSE251950	Visium	72 sections, all used for donor correlations; 71 used for niche quartiles; 10 libraries	20 donors; 10 libraries	spatial validation

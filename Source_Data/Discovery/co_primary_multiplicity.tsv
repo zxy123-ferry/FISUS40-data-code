@@ -1,0 +1,3 @@
+endpoint	raw_p	bonferroni_threshold	sidak_threshold	bonferroni_pass	sidak_pass
+G	0.012826393254824495	0.025	0.025320565519103666	True	True
+C	2.7883759743821475e-05	0.025	0.025320565519103666	True	True

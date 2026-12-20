@@ -1,0 +1,7 @@
+cohort	fisus_bridge_included	reason
+GSE66229	True	observed_genes_at_least_5
+GSE13911	True	observed_genes_at_least_5
+GSE65801	False	platform_annotation_insufficient
+GSE51575	True	observed_genes_at_least_5
+GSE33335	True	observed_genes_at_least_5
+GSE214293	True	observed_genes_at_least_5

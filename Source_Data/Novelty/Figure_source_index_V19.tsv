@@ -1,0 +1,18 @@
+figure	content	source_files
+Figure01	Study design	figures/Figure01_Study_design.png
+Figure02	G/C co-primary endpoints	analysis/v18/v18_paired_transition_summary.tsv
+Figure03	FOXM1 perturbation and BDI	analysis/v18/v18_paired_transition_meta.tsv
+Figure04	Perturbation and epithelial validation	analysis/v18/v18_paired_transition_effects.tsv
+Figure05	Residual-K programme discovery	analysis/four_state/four_state_bulk_sample_assignments.tsv
+Figure06	FISUS40 construction and stability	tables/Table2_FISUS40_genes.tsv
+Figure07	External validation	analysis/v18/v18_independent_reference_summary.tsv
+Figure08	Novelty and matched null controls	analysis/v18/v18_latent_module_summary.json
+Figure09	Donor-level spatial inference	analysis/v18/v18_spatial_donor_primary.tsv
+Figure10	GSE270678 spatial niche	analysis/four_state/four_state_spatial_niche_summary.tsv
+Figure11	GSE251950 independent validation	analysis/v18/v18_independent_reference_summary.tsv
+Figure12	Bulk four-state classification	analysis/four_state/four_state_bulk_binary_models.tsv
+Figure13	Spatial four-state enrichment	analysis/four_state/four_state_spatial_niche_composition.tsv
+Figure14	Discovery-only latent module	analysis/v18/v18_latent_module_summary.json
+Figure15	Niche archetype sensitivity	analysis/v18/v18_niche_archetype_donor_tests.tsv
+Figure16	G+C+-internal programmes	analysis/v18/v18_gcplus_program_meta.tsv
+Figure17	Paired transition	analysis/v18/v18_paired_transition_meta.tsv

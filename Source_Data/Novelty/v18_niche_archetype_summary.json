@@ -1,0 +1,38 @@
+{
+  "features": [
+    "tumor_core",
+    "Epi",
+    "macrophage",
+    "CAF",
+    "myeloid",
+    "plasma",
+    "chief",
+    "TLS",
+    "stromal_interface"
+  ],
+  "training_cohort": "GSE270678",
+  "test_cohort": "GSE251950",
+  "selected_k": 2,
+  "n_spots_with_archetype": 136022,
+  "enrichment_rows": 4,
+  "donor_tests": [
+    {
+      "cohort": "GSE270678",
+      "top_archetype": 1,
+      "n_donors": 20,
+      "mean_fraction_difference": 0.18758455054115133,
+      "median_fraction_difference": 0.17897118361514652,
+      "positive_donors": 20,
+      "wilcoxon_p": 1.9073486328125e-06
+    },
+    {
+      "cohort": "GSE251950",
+      "top_archetype": 1,
+      "n_donors": 10,
+      "mean_fraction_difference": 0.13866989712884606,
+      "median_fraction_difference": 0.11153143238941188,
+      "positive_donors": 8,
+      "wilcoxon_p": 0.009765625
+    }
+  ]
+}

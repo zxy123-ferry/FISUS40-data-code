@@ -1,0 +1,17 @@
+sample_id	donor	stage	histology	region_label
+GSM8349933	D01	I	Intestinal	In-between
+GSM8349934	D01	I	Intestinal	Edge
+GSM8349935	D09	III	Indeterminate	In-between/Edge
+GSM8349936	D10	III	Intestinal	Core/In-between
+GSM8349937	D11	III	Indeterminate	Core/In-between
+GSM8349938	D15	III	Indeterminate	In-between/Edge
+GSM8349939	D16	III	Diffuse	Core/In-between
+GSM8349940	D18	III	Diffuse	In-between
+GSM8349941	D21	III	Indeterminate	In-between/Edge
+GSM8349942	D23	II	Intestinal	Core/In-between
+GSM8349943	D24	II	Intestinal	In-between
+GSM8349944	D26	II	Intestinal	Core
+GSM8349945	D26	II	Intestinal	In-between
+GSM8349946	D26	II	Intestinal	Edge
+GSM8349947	D27	II	Intestinal	Core
+GSM8349948	D27	II	Intestinal	Edge

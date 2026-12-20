@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+statsmodels
+lifelines
+matplotlib
+Pillow
+scikit-learn
+gseapy
+h5py
+requests
+python-docx

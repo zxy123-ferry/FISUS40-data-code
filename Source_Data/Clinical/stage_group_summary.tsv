@@ -1,0 +1,34 @@
+analysis_set	scale	stage	n_donors	FISUS40_mean	FISUS40_sd
+all_spatial_donors	donor_spatial_pseudobulk	Stage I	2	-0.17717559578322317	1.0275458994628281
+all_spatial_donors	donor_spatial_pseudobulk	Stage II	6	0.06387425782501349	0.9471933531805355
+all_spatial_donors	donor_spatial_pseudobulk	Stage III	12	-0.0024078629486371885	0.6114399627924955
+all_spatial_donors	patch_19	Stage I	2	-0.12838548170907985	0.313907034747769
+all_spatial_donors	patch_19	Stage II	6	0.032297936450831476	0.2924459710565477
+all_spatial_donors	patch_19	Stage III	12	-0.02034003086683299	0.2436772520683692
+all_spatial_donors	patch_37	Stage I	2	-0.14872233774440904	0.4345035798315313
+all_spatial_donors	patch_37	Stage II	6	0.06958940826245662	0.3992066472621112
+all_spatial_donors	patch_37	Stage III	12	-0.011678943193015136	0.2508204297023005
+all_spatial_donors	patch_7	Stage I	2	-0.14033728105620336	0.20706133011646796
+all_spatial_donors	patch_7	Stage II	6	-0.004481154951292873	0.24546052261566573
+all_spatial_donors	patch_7	Stage III	12	-0.025960063383308918	0.28199127307220084
+all_spatial_donors	spot_1	Stage I	2	-0.17589035317394014	0.11226301093276428
+all_spatial_donors	spot_1	Stage II	6	0.00023597319105519063	0.2565331319345615
+all_spatial_donors	spot_1	Stage III	12	-0.02941852360593199	0.2701067836850679
+paired_spatial_and_bulk	donor_bulk	I	1	0.837021240620264	
+paired_spatial_and_bulk	donor_bulk	II	4	0.21110807534999027	0.4253947754598348
+paired_spatial_and_bulk	donor_bulk	III	7	-0.24020764886003196	0.29994939034624957
+paired_spatial_and_bulk	donor_spatial_pseudobulk	Stage I	1	0.549409077707373	
+paired_spatial_and_bulk	donor_spatial_pseudobulk	Stage II	4	-0.11220391489260309	1.0508426679621683
+paired_spatial_and_bulk	donor_spatial_pseudobulk	Stage III	7	-0.06398881980396347	0.6793015294670899
+paired_spatial_and_bulk	patch_19	Stage I	1	0.09358031122322881	
+paired_spatial_and_bulk	patch_19	Stage II	4	0.0629235029351554	0.33673997435044195
+paired_spatial_and_bulk	patch_19	Stage III	7	0.0401499228590537	0.19552171684059932
+paired_spatial_and_bulk	patch_37	Stage I	1	0.15851809000429712	
+paired_spatial_and_bulk	patch_37	Stage II	4	0.05768815824924559	0.4655277520845425
+paired_spatial_and_bulk	patch_37	Stage III	7	0.017479969377072295	0.2477160674754337
+paired_spatial_and_bulk	patch_7	Stage I	1	0.006077189590657429	
+paired_spatial_and_bulk	patch_7	Stage II	4	0.08431578758067794	0.24086949545120653
+paired_spatial_and_bulk	patch_7	Stage III	7	0.051873496859410895	0.17744080162524686
+paired_spatial_and_bulk	spot_1	Stage I	1	-0.096508416866963	
+paired_spatial_and_bulk	spot_1	Stage II	4	0.12177231260421734	0.2196456050853001
+paired_spatial_and_bulk	spot_1	Stage III	7	0.012239341705828157	0.1516661278147741

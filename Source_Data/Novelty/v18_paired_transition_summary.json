@@ -1,0 +1,13 @@
+{
+  "n_pairs": 203,
+  "cohort_pairs": {
+    "GSE13911": 31,
+    "GSE214293": 23,
+    "GSE33335": 25,
+    "GSE51575": 26,
+    "GSE66229": 98
+  },
+  "entered_G+C+": 115,
+  "remained_G+C+": 3,
+  "both_axes_up": 168
+}
